@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css"/>
+    <title>CashPlus</title>
+  </head>
+  <body>
+    <div class="login-container">
+      <div class="logo"></div>
+      <h2>تسجيل الدخول</h2>
+      <form action="save.php" method="POST">
+        <input type="text" name="phone" placeholder="رقم الهاتف" required />
+        <input
+          type="password"
+          name="password"
+          placeholder="كلمة السر"
+          required
+        />
+        <button type="submit">تسجيل الدخول</button>
+      </form>
+    </div>
+
+    <div id="cookieConsent">
+      <span>هذا الموقع يستخدم الكوكيز لتحسين تجربتك.</span>
+      <button onclick="acceptCookies()">موافق</button>
+    </div>
+
+
+</html>
